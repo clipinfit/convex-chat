@@ -69,7 +69,7 @@ export default function HomePage() {
               </Link>
               <a
                 className="secondary-action"
-                href="https://github.com/dciccale/convex-chat"
+                href="https://github.com/clipinfit/convex-chat"
               >
                 View on GitHub
               </a>
@@ -198,7 +198,7 @@ export default function HomePage() {
           </Link>
           <a
             className="secondary-action"
-            href="https://github.com/dciccale/convex-chat/tree/main/apps/example"
+            href="https://github.com/clipinfit/convex-chat/tree/main/apps/example"
           >
             Browse the example
           </a>

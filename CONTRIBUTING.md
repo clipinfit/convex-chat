@@ -8,7 +8,7 @@ fixes, and focused pull requests are welcome.
 Use Node.js 20 or newer and pnpm 10.
 
 ```sh
-git clone git@github.com:dciccale/convex-chat.git
+git clone git@github.com:clipinfit/convex-chat.git
 cd convex-chat
 pnpm install
 pnpm build

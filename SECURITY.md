@@ -1,7 +1,7 @@
 # Security policy
 
 Please report vulnerabilities through a
-[private GitHub security advisory](https://github.com/dciccale/convex-chat/security/advisories/new).
+[private GitHub security advisory](https://github.com/clipinfit/convex-chat/security/advisories/new).
 Do not open a public issue for a suspected vulnerability. Include the affected
 version or commit, reproduction steps, impact, and any suggested mitigation.
 

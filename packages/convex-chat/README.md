@@ -1,6 +1,7 @@
 # convex-chat
 
 Authorization-aware direct and small-group chat primitives for Convex.
+Maintained by [CLIPIN](https://github.com/clipinfit).
 
 [![Convex Component](https://www.convex.dev/components/badge/convex-chat)](https://www.convex.dev/components/convex-chat)
 
@@ -78,11 +79,11 @@ Attachment bytes and storage credentials stay outside the component. The
 host application can integrate Cloudflare R2, native Convex storage, S3, or
 another provider without changing the durable chat model.
 
-See the [repository README](https://github.com/dciccale/convex-chat#readme),
+See the [repository README](https://github.com/clipinfit/convex-chat#readme),
 [supported contract](https://convex-chat.dev/docs/reference/supported-contract),
-[presence guide](https://github.com/dciccale/convex-chat/blob/main/apps/web/content/docs/guides/presence.md),
-[attachment guide](https://github.com/dciccale/convex-chat/blob/main/apps/web/content/docs/guides/attachments.md),
-and [security policy](https://github.com/dciccale/convex-chat/security/policy)
+[presence guide](https://github.com/clipinfit/convex-chat/blob/main/apps/web/content/docs/guides/presence.md),
+[attachment guide](https://github.com/clipinfit/convex-chat/blob/main/apps/web/content/docs/guides/attachments.md),
+and [security policy](https://github.com/clipinfit/convex-chat/security/policy)
 for more detail.
 
 Projects importing `convex-chat/test` should install compatible `convex-test`

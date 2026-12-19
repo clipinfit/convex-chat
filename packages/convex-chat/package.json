@@ -11,14 +11,14 @@
     "realtime",
     "typescript"
   ],
-  "homepage": "https://github.com/dciccale/convex-chat#readme",
+  "homepage": "https://github.com/clipinfit/convex-chat#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dciccale/convex-chat.git",
+    "url": "git+https://github.com/clipinfit/convex-chat.git",
     "directory": "packages/convex-chat"
   },
   "bugs": {
-    "url": "https://github.com/dciccale/convex-chat/issues"
+    "url": "https://github.com/clipinfit/convex-chat/issues"
   },
   "license": "Apache-2.0",
   "engines": {

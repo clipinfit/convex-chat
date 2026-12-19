@@ -1,8 +1,9 @@
 # convex-chat
 
 Authorization-aware chat primitives for [Convex](https://www.convex.dev/).
+Maintained by [CLIPIN](https://github.com/clipinfit).
 
-[![CI](https://github.com/dciccale/convex-chat/actions/workflows/ci.yml/badge.svg)](https://github.com/dciccale/convex-chat/actions/workflows/ci.yml)
+[![CI](https://github.com/clipinfit/convex-chat/actions/workflows/ci.yml/badge.svg)](https://github.com/clipinfit/convex-chat/actions/workflows/ci.yml)
 [![Convex Component](https://www.convex.dev/components/badge/convex-chat)](https://www.convex.dev/components/convex-chat)
 [![Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![stable](https://img.shields.io/badge/status-stable-brightgreen.svg)](CHANGELOG.md)
